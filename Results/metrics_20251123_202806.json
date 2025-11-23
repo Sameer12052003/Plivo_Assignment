@@ -1,0 +1,51 @@
+{
+    "per_entity": {
+        "CITY": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+        },
+        "CREDIT_CARD": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+        },
+        "DATE": {
+            "precision": 0.7777777777777778,
+            "recall": 1.0,
+            "f1": 0.8750000000000001
+        },
+        "EMAIL": {
+            "precision": 0.5777777777777777,
+            "recall": 0.8666666666666667,
+            "f1": 0.6933333333333332
+        },
+        "LOCATION": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+        },
+        "PERSON_NAME": {
+            "precision": 0.8369565217391305,
+            "recall": 0.9058823529411765,
+            "f1": 0.8700564971751413
+        },
+        "PHONE": {
+            "precision": 0.7142857142857143,
+            "recall": 0.7142857142857143,
+            "f1": 0.7142857142857143
+        }
+    },
+    "macro_f1": 0.593239363542027,
+    "pii": {
+        "precision": 0.8090185676392573,
+        "recall": 0.9131736526946108,
+        "f1": 0.8579465541490857
+    },
+    "non_pii": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+    },
+    "pretty_output": "Per-entity metrics:\nCITY            P=0.000 R=0.000 F1=0.000\nCREDIT_CARD     P=1.000 R=1.000 F1=1.000\nDATE            P=0.778 R=1.000 F1=0.875\nEMAIL           P=0.578 R=0.867 F1=0.693\nLOCATION        P=0.000 R=0.000 F1=0.000\nPERSON_NAME     P=0.837 R=0.906 F1=0.870\nPHONE           P=0.714 R=0.714 F1=0.714\n\nMacro-F1: 0.593\n\nPII-only metrics: P=0.809 R=0.913 F1=0.858\nNon-PII metrics: P=0.000 R=0.000 F1=0.000"
+}
