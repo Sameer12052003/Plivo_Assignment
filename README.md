@@ -86,3 +86,14 @@ Each metrics or predictions file (e.g., metrics_20251123_202806.json) also uses 
 | --------------- | ------------- |
 | **p50 latency** | **308.86 ms** |
 | **p95 latency** | **806.15 ms** |
+
+
+### Observations
+
+There is a tradeoff between latency and predicion. Usage of a heavy model will give high precision but high latency. Usage of light weight model will give lower latency but lower precision.
+
+Fine-tuning the model did not improve the precision and F1 score.
+
+Reducing the max_length to 64 from 256 improved the latency from 806.15 ms to 170 ms, but it reduced the preformance of the model
+
+I got PII Precision  = **0.809** which is less than 0.80
